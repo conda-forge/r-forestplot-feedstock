@@ -3,7 +3,7 @@
 
 package:
   name: r-forestplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1f6e4795fb7411a1161494ab6f592e32044f45253bb6a2e02bbca4ac146102e7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
